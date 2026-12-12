@@ -18,6 +18,10 @@ This demo uses pyvista and allows you to visualize what the masscompose package 
 <img width="1600" height="794" alt="image" src="https://github.com/user-attachments/assets/5f7ebcd7-2b36-4e39-8657-f8e8588f977b" />
 
 
+## Devlog
+
+The full build history is in [DEVLOG.md](DEVLOG.md). It walks through six entries, from the first mass-properties script written for the UAV NeoSIM drone simulator, through the pytest suite and the demo app, to the PyPI release and the final ship, with screenshots and the time logged for each step.
+
 ## Installation
 
 ```
